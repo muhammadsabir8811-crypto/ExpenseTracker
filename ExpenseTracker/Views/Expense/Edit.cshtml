@@ -1,0 +1,37 @@
+﻿@model ExpenseTracker.Models.Expense
+
+<div class="container mt-4">
+
+    <div class="card p-4 bg-dark text-light">
+
+        <h3>Edit Expense</h3>
+
+        <form asp-action="Edit" method="post">
+
+            <input type="hidden" asp-for="id" />
+
+            <input asp-for="name"
+                   class="form-control mb-2 bg-dark text-light"
+                   placeholder="Title" />
+
+            <input asp-for="amount"
+                   class="form-control mb-2 bg-dark text-light"
+                   placeholder="Amount" />
+
+            <input asp-for="Date"
+                   type="date"
+                   class="form-control mb-2 bg-dark text-light" />
+
+            <input asp-for="category"
+                   class="form-control mb-3 bg-dark text-light"
+                   placeholder="Category" />
+
+            <button type="submit" class="btn btn-success">
+                Update Expense
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
